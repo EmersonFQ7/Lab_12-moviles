@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "498894310186",
+    "project_id": "authfirebaseapp-99dbb",
+    "storage_bucket": "authfirebaseapp-99dbb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498894310186:android:b76d59d6b20620de4dec53",
+        "android_client_info": {
+          "package_name": "com.tecsup.lab_12_flores"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaIVNy264dX4UUMJXSlPxfPUpACLATiDk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
